@@ -1,2 +1,2 @@
-# huewisp-privacy
-Public privacy policy and support for Huewisp.
+# DotPuzz Privacy and Support
+Public privacy policy and support for DotPuzz.
